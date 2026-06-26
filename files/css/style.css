@@ -1,0 +1,310 @@
+.nav-link {
+  color: #333 !important;
+}
+
+.nav-link:hover {
+  color: #e67e22 !important;
+}
+
+.btn-warning {
+  background-color: #e67e22;
+  border: none;
+  color: #fff;
+}
+
+.btn-warning:hover {
+  background-color: #cf711f;
+}
+.hero-section {
+  background: #fdf2e9;
+}
+
+.cust {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: -10px;
+  border: 2px solid #fff;
+}
+/* section */
+.section-how {
+  background: #fff;
+}
+
+/* الصور */
+.step-img {
+  width: 40%;
+}
+
+/* الدواير */
+.step-img-box {
+  position: relative;
+  display: inline-block;
+}
+
+.step-img-box::before,
+.step-img-box::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.step-img-box::before {
+  width: 300px;
+  height: 300px;
+  background: #fdf2e9;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.step-img-box::after {
+  width: 220px;
+  height: 220px;
+  background: #fae5d3;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.meal-card {
+  border-radius: 12px;
+  overflow: hidden; /* عشان الصورة تتقص مع انحناء الكارت */
+  transition: all 0.4s;
+  background-color: #fff;
+}
+
+.meal-card:hover {
+  transform: translateY(-1.2rem);
+  box-shadow: 0 3.2rem 6.4rem rgba(0, 0, 0, 0.06) !important;
+}
+
+.meal-img {
+  transition: all 0.4s;
+}
+
+/* لو حبيتي الصورة تعمل زووم خفيف لما تقفي عليها */
+.meal-card:hover .meal-img {
+  transform: scale(1.05);
+}
+
+.meal-attributes span {
+  font-size: 18px;
+  color: #555;
+}
+
+.diets-container li span {
+    font-size: 18px;
+    color: #555;
+}
+/* --- ستايل السكشن بشكل عام --- */
+.section-testimonials {
+  background-color: #fdf2e9; /* لون خلفية هادي زي التصميم */
+}
+
+/* --- تنسيقات النصوص --- */
+.subheading {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #cf711f; /* اللون البرتقالي الأساسي */
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+}
+
+.heading-secondary {
+  font-size: 4.4rem;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #333;
+}
+
+/* --- تنسيقات الشهادات الفردية --- */
+.testimonial-img {
+  border-radius: 50%; /* الصور مدورة */
+}
+
+.testimonial-text {
+  font-size: 1.8rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.testimonial-name {
+  font-size: 1.6rem;
+  color: #777;
+}
+
+/* --- حل مشكلة الجاليري (الجزء السحري) --- */
+.custom-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 أعمدة ثابتة */
+  gap: 1.6rem; /* مسافة بين الصور */
+  padding: 1.6rem;
+  background-color: #fff; /* خلفية بيضا للجاليري */
+}
+
+.gallery-item {
+  overflow: hidden; /* عشان تأثير الزوم ما يطلعش بره */
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  
+  /* أهم خاصيتين لحل مشكلتك: */
+  aspect-ratio: 1 / 1; /* بيجبر الصورة تبقى مربعة مثالية مهما كانت أبعادها الأصلية */
+  object-fit: cover;   /* بيخلي الصورة تملى المربع من غير ما تتمط، بيقص الزيادات */
+  
+  transition: all 0.4s;
+}
+
+/* تأثير الهوفر */
+.gallery-item img:hover {
+  transform: scale(1.1); /* زوم بسيط */
+}
+
+/* --- لجعل التصميم متجاوب (Responsive) --- */
+@media (max-width: 991px) {
+  /* على التابلت والموبايل، السكشنين بييجوا تحت بعض */
+  .heading-secondary {
+    font-size: 3.6rem;
+  }
+}/* --- إعدادات أساسية لضمان عمل الـ PX صح --- */
+.section-testimonials {
+  background-color: #fdf2e9;
+  font-family: 'Rubik', sans-serif;
+}
+
+/* --- تنسيقات النصوص بعد التصغير --- */
+.subheading {
+  font-size: 16px;
+  font-weight: 500;
+  color: #cf711f;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.heading-secondary {
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 700;
+  color: #333;
+  letter-spacing: -1px;
+}
+
+/* --- تنسيقات الشهادات (النص الداخلي) --- */
+.testimonial-img {
+  border-radius: 50%;
+}
+
+.testimonial-text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #555;
+}
+
+.testimonial-name {
+  font-size: 16px;
+  color: #777;
+  font-style: italic;
+}.section-testimonials {
+  background-color: #fdf2e9;
+  overflow: hidden; /* عشان نضمن مفيش حاجة تخرج بره */
+}
+
+/* عشان الصور تطلع مربعة ومظبوطة بالبوتستراب */
+.gallery-img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* تنسيق العناوين (صغرناها عشان متكونش ضخمة) */
+.subheading {
+  font-size: 16px;
+  color: #cf711f;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.heading-secondary {
+  font-size: 36px;
+  color: #333;
+  font-weight: 700;
+  margin-top: 10px;
+}
+/* تنسيق الـ Footer الأساسي */
+.footer {
+    padding: 80px 0;
+    border-top: 1px solid #eee;
+    background-color: #fff;
+    color: #555;
+    font-family: sans-serif; /* أو أي Font تحبيه */
+}
+
+/* تنسيق العناوين (Contact us, Account, etc.) */
+.footer-heading {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 35px;
+    color: #333;
+}
+
+/* تنسيق اللينكات والقوائم */
+.footer-nav {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-link:link,
+.footer-link:visited {
+    text-decoration: none;
+    font-size: 16px;
+    color: #767676;
+    transition: all 0.3s;
+    line-height: 1.6;
+}
+
+.footer-link:hover,
+.footer-link:active {
+    color: #555;
+}
+
+/* تنسيق السوشيال ميديا */
+.social-links {
+    list-style: none;
+    padding: 0;
+    gap: 24px; /* المسافة بين الأيقونات */
+}
+
+.bi {
+    font-size: 24px;
+    color: #767676;
+}
+
+.bi:hover {
+    color: #555;
+}
+
+/* تنسيق بيانات الاتصال */
+.contacts {
+    font-style: normal;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.address {
+    margin-bottom: 24px;
+}
+
+/* الحقوق المحفوظة */
+.copyright {
+    font-size: 14px;
+    color: #888;
+    margin-top: 32px;
+}
